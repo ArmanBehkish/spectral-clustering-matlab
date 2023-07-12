@@ -1,0 +1,11 @@
+The main code of the spectral clustering project is in spectral_clustering.m file.
+at the beggining of the file there is a dataset section 
+%DATASETS
+uncommnet each group to select the dataset (Circle, Spiral, 3D)
+
+The commented codes at the end of the file are for experiments with
+different clustering algorithms. uncomment each group to test!
+
+The generateEllipses.m and plotEllipses.m are for generating and plottig
+the 3D datasets.
+
